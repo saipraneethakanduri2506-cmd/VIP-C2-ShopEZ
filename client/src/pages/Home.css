@@ -1,0 +1,50 @@
+.home-container {
+  padding: 40px;
+}
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 50px;
+}
+.categories div {
+  background: #dbeafe;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+.categories {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.category-card {
+  background: #dbeafe;
+  border-radius: 20px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 32px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.category-card span {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+.category-card:hover {
+  transform: translateY(-5px);
+  background: #bfdbfe;
+}

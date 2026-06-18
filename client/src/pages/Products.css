@@ -1,0 +1,44 @@
+.products-layout {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.filter-panel {
+  width: 260px;
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 10px;
+  position: sticky;
+  top: 80px;
+  height: fit-content;
+}
+
+.filter-panel select,
+.filter-panel input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.clear-btn {
+  width: 100%;
+  padding: 8px;
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: darkred;
+}
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
