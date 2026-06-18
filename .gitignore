@@ -2,3 +2,6 @@ node_modules/
 .env
 **/.env
 .vscode/
+ScreenShots/Demo.mp4
+*.mp4
+server/uploads/

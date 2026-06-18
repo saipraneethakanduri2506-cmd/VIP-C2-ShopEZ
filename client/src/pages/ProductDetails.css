@@ -10,10 +10,10 @@
   flex: 1;
 }
 .product-main-image {
-  width: 100%;
-  max-width: 500px;
-  border-radius: 12px;
+  width: 100px;
+  height: 100px;
   object-fit: cover;
+  border-radius: 10px;
 }
 .product-info-section {
   flex: 1;

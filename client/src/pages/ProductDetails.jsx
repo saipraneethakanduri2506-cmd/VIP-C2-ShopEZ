@@ -63,11 +63,11 @@ function ProductDetails() {
       <Navbar />
       <div className="product-details">
         <div className="product-image-section">
-          <img
-            src={product.mainImg}
-            alt={product.title}
-            className="product-main-image"
-          />
+         <img
+  src={`http://localhost:5000${product.mainImg}`}
+  alt={product.title}
+  className="product-main-image"
+/>
         </div>
         <div className="product-info-section">
           <h1>{product.title}</h1>
